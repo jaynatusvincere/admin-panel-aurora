@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aurora Panel by Jay 💫</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="stars"></canvas>
+
+  <div class="main" id="mainPanel">
+    <img src="foto.jpg" alt="Jay" class="profile-img" />
+
+    <div class="panel">
+      <h1>AURORA WEBSITE PANEL</h1>
+      <p>Control your simulation safely 🌌</p>
+      <input id="websiteInput" type="text" placeholder="Enter website link to simulate block">
+      <button id="checkBtn">CHECK WEB</button>
+      <div id="message"></div>
+    </div>
+
+    <footer>©Jay - 2025</footer>
+  </div>
+
+  <div class="ban-screen" id="banScreen">
+    <div class="ban-content">
+      <h2>⚠️ WEBSITE BANNED BY JAY 💫</h2>
+      <p id="bannedDomain"></p>
+      <button id="backBtn">BACK TO PANEL</button>
+    </div>
+  </div>
+
+  <audio id="clickSound" src="aurora.mp3" preload="auto"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
